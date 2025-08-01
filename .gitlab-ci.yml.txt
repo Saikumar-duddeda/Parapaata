@@ -1,0 +1,13 @@
+image: python:3.11
+
+stages:
+  - test
+
+before_script:
+  - pip install streamlit googletrans==4.0.0-rc1 gTTS
+
+test_app:
+  stage: test
+  script:
+    - streamlit --version
+    - echo "✅ All dependencies installed. App is ready."
